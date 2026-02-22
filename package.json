@@ -10,7 +10,7 @@
   "author": "Radovan Balog",
   "license": "ISC",
   "dependencies": {
-    "glob": "^7.1.4",
-    "rimraf": "^2.7.0"
+    "glob": "^13.0.6",
+    "rimraf": "^6.1.3"
   }
 }
